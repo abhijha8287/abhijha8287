@@ -9,9 +9,9 @@ Final year of the four-year BS in Data Science at IIT Madras (B.Sc. completed 20
 
 [Portfolio](https://abhijha8287.github.io/portfolio) · [Resume](https://abhijha8287.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abhishekjha15/) · [Email](mailto:abhijha8287@gmail.com)
 
-| Rank 1 | Top 1% | <3 months | 15 days |
+| 2× Rank 1 | Top 1% | <3 months | 15 days |
 |:--|:--|:--|:--|
-| Kaggle, IIT Madras Data Science Lab | Kaggle, IIT Madras MLP project | to launch Trackleo's first AI platform | to build Pips AI |
+| Kaggle, IIT Madras course competitions | Kaggle, IIT Madras MLP project | to launch Trackleo's first AI platform | to build Pips AI |
 
 ### Experience
 
@@ -29,6 +29,7 @@ Built WorkSphere AI, a collaborative productivity platform (estimated 35% task-e
 
 ### Competitions
 
+**Rank 1** · <a href="https://www.kaggle.com/competitions/bonus-assignment-week-5-lab-course/leaderboard" target="_blank">Emotion Recognition in Low-Resource Languages</a> (Kaggle, IIT Madras lab course): six-class emotion classification in Santali, Kashmiri and Manipuri with Gemma 3 1B; macro-F1 0.628, first of 13 teams<br>
 **Rank 1** · <a href="https://www.kaggle.com/competitions/apple-disease-classification-26-t-3/leaderboard" target="_blank">Apple Disease Classification</a> (Kaggle, IIT Madras Data Science Lab)<br>
 **Top 1%** · <a href="https://www.kaggle.com/competitions/engage-2-value-from-clicks-to-conversions/leaderboard" target="_blank">Engage 2: Value from Clicks to Conversions</a> (Kaggle, IIT Madras MLP project)
 
