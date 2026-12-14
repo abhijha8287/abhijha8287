@@ -5,7 +5,7 @@
 
 Most AI projects never leave the demo. I build the ones that do: LLM agents, deep learning models, evaluation and deployment, taken from idea to production in weeks.
 
-Final year of the four-year BS in Data Science at IIT Madras (B.Sc. completed 2026). Previously Founding Engineer at Trackleo Technologies. **Available now for full-time, remote AI/ML roles.**
+Final year of the four-year BS in Data Science at IIT Madras (B.Sc. completed 2026). Currently Senior Workflow Engineer at Amira AI and Software Developer at the Madras High Court; previously Founding Engineer at Trackleo Technologies.
 
 [Portfolio](https://abhijha8287.github.io/portfolio) · [Resume](https://abhijha8287.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abhishekjha15/) · [Email](mailto:abhijha8287@gmail.com)
 
@@ -14,6 +14,15 @@ Final year of the four-year BS in Data Science at IIT Madras (B.Sc. completed 20
 | Kaggle, IIT Madras course competitions | Kaggle, IIT Madras MLP project | to launch Trackleo's first AI platform | to build Pips AI |
 
 ### Experience
+
+`Dec 2026 – Present` &nbsp; **Senior Workflow Engineer** · Amira AI (remote)<br>
+Building AI workflow automation for a conversational AI company.
+
+`Dec 2026 – Present` &nbsp; **Software Developer** · Madras High Court (Office of the Central Project Coordinator), Chennai<br>
+Software development for the court's IT projects.
+
+`Oct 2026 – Dec 2026` &nbsp; **Data Science Intern (Part-time)** · Nuel (remote)<br>
+Built and tested external data sources (shipping rates, tariff and trade updates, freight) for a supply-chain optimisation startup's data engine.
 
 `Feb 2026 – Jul 2026` &nbsp; **Founding Engineer (Web Developer & Data Scientist)** · Trackleo Technologies<br>
 Launched the company's first AI platform with the CEO in under three months; took a five-class retinal disease classifier from experiment to production.
