@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Abhishek Jha, AI/ML Engineer" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
+  <img alt="Abhishek Jha, AI/ML Engineer" src="assets/header-light.svg?v=2" width="100%">
 </picture>
 
 Most AI projects never leave the demo. I build the ones that do: LLM agents, deep learning models, evaluation and deployment, taken from idea to production in weeks.
