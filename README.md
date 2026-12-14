@@ -3,11 +3,9 @@
   <img alt="Abhishek Jha, AI/ML Engineer" src="assets/header-light.svg?v=2" width="100%">
 </picture>
 
-I build AI that runs in production: LLM agents, AI workflows, deep learning models and the software around them, taken from idea to production in weeks.
+Senior Workflow Engineer at Amira AI and Software Developer at the Madras High Court. I build LLM agents, AI workflows and deep learning models, and take them to production.
 
-**Now:** Senior Workflow Engineer at **Amira AI**, building AI workflow automation for a conversational AI company, and Software Developer at the **Madras High Court** (Office of the Central Project Coordinator).
-
-**Before:** Founding Engineer at Trackleo Technologies, where I helped launch the company's first AI platform. Final year of the four-year BS in Data Science at IIT Madras (B.Sc. completed 2026).
+Previously Founding Engineer at Trackleo Technologies · BS in Data Science, IIT Madras.
 
 [Portfolio](https://abhijha8287.github.io/portfolio) · [Resume](https://abhijha8287.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abhishekjha15/) · [Email](mailto:abhijha8287@gmail.com)
 
