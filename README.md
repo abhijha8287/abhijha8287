@@ -3,7 +3,7 @@
   <img alt="Abhishek Jha, AI/ML Engineer" src="assets/header-light.svg?v=2" width="100%">
 </picture>
 
-Hi, I'm Abhishek. I work as a Senior Workflow Engineer at Amira AI and a Software Developer at the Madras High Court.
+Hi, I'm Abhishek. I work as a Software Developer at the Madras High Court.
 
 I mostly build with LLMs: agents, workflows and the backend that makes them work for real users. Before this I was a founding engineer at Trackleo, and I'm in my final year of the BS in Data Science at IIT Madras.
 
@@ -15,8 +15,6 @@ I mostly build with LLMs: agents, workflows and the backend that makes them work
 
 ### Experience
 
-`Dec 2026 – Present` &nbsp; **Senior Workflow Engineer** · Amira AI (remote)<br>
-Building AI workflow automation for a conversational AI company.
 
 `Dec 2026 – Present` &nbsp; **Software Developer** · Madras High Court (Office of the Central Project Coordinator), Chennai<br>
 Software development for the court's IT projects.
